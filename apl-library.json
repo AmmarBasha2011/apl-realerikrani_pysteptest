@@ -1,0 +1,20 @@
+{
+  "name": "realerikrani_pysteptest",
+  "package": "realerikrani-pysteptest",
+  "version": "1.0.0",
+  "title": "مكتبة realerikrani_pysteptest للغة APL",
+  "description": "مكتبة realerikrani للغة APL. كلمات عربية للغة APL تلف حزمة realerikrani.",
+  "entry": "realerikrani_pysteptest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "realerikrani-pysteptest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "realerikrani_pysteptest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-realerikrani_pysteptest"
+}
