@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة realerikrani_pysteptest للغة APL
 
 مكتبة realerikrani للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `realerikrani`.
